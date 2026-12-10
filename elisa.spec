@@ -6,7 +6,7 @@
 
 Summary:	A powerful media player for Plasma
 Name:		elisa
-Version:	26.08.3
+Version:	26.12.0
 Release:	%{?git:0.%{git}.}1
 License:	LGPLv2+
 Group:		Sound
@@ -50,6 +50,7 @@ BuildRequires:	pkgconfig(Qt6Test)
 BuildRequires:	pkgconfig(Qt6QuickTest)
 BuildRequires:	pkgconfig(Qt6WebSockets)
 BuildRequires:	pkgconfig(Qt6Widgets)
+BuildRequires:	cmake(DragonMediaBackend)
 
 %rename %{_lib}%{name}0
 %rename plasma6-elisa
