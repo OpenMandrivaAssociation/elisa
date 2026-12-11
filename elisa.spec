@@ -71,3 +71,4 @@ A powerful media player for Plasma.
 %{_iconsdir}/hicolor/*/apps/elisa.png
 %{_datadir}/metainfo/org.kde.elisa.appdata.xml
 %{_datadir}/dbus-1/services/org.kde.elisa.service
+%{_datadir}/config.kcfg/elisa_core.kcfg
